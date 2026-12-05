@@ -2415,6 +2415,13 @@ p {
   }
 }
 
+/* Phones see the phone mockup first, then the desktop frame. */
+@media (max-width: 599px) {
+  .work-phone {
+    order: -1;
+  }
+}
+
 /* ============================================================
    Responsive
    ============================================================ */
