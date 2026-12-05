@@ -37,3 +37,7 @@ worker/**
 # Prompt files and notes for Claude Code, never public
 docs
 docs/**
+
+# Raw photo originals (optimised copies live in images/)
+images/new-photos
+images/new-photos/**
