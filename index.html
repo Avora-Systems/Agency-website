@@ -324,16 +324,14 @@
           <h2 id="how-heading">How it works</h2>
           <p class="section-lede">From first call to full automation, in three steps.</p>
         </div>
-        <!-- PHOTO SLOT (section 6): replace with the optimised generated
-             photo from images/new-photos/how-it-works.jpg (WebP, srcset,
-             width/height set, honest alt, no client or real-job caption).
-             It sits beside the heading on purpose: this section only pins on
-             desktop while its full height fits the viewport (see AGENTS.md),
-             and a photo below the steps made it too tall to pin at 1440x900. -->
-        <figure class="photo-slot photo-slot--steps reveal">
-          <div class="photo-slot__frame">
-            <p class="photo-slot__label"><strong>Photo placeholder</strong>Generated photo: an audit call, laptop and notepad on a kitchen table, no faces or text.<span>images/new-photos/how-it-works.jpg</span></p>
-          </div>
+        <!-- AI-generated with Higgsfield (see AGENTS.md). Beside the
+             heading on purpose: this section only pins on desktop while its
+             full height fits the viewport. 5:2 crop on desktop, 3:2 below. -->
+        <figure class="how-photo reveal">
+          <picture>
+            <source media="(min-width: 921px)" srcset="images/how-it-works/how-it-works-wide-400.webp 400w, images/how-it-works/how-it-works-wide-800.webp 800w" sizes="22rem" width="800" height="320">
+            <img src="images/how-it-works/how-it-works-960.webp" srcset="images/how-it-works/how-it-works-480.webp 480w, images/how-it-works/how-it-works-960.webp 960w" sizes="min(30rem, 100vw - 2.5rem)" width="960" height="640" loading="lazy" decoding="async" alt="A hand sketching a simple diagram of boxes and arrows in a notebook, beside a laptop, a phone and a mug of tea on a kitchen table.">
+          </picture>
         </figure>
       </div>
 
@@ -417,16 +415,10 @@
         <p class="section-lede">Two ways we give you your time back.</p>
       </div>
 
-      <!-- PHOTO SLOT (section 6): replace this figure with the optimised
-           generated photo from images/new-photos/what-we-build.jpg (WebP,
-           srcset 800/1600/2400, width/height set). Honest alt text that
-           describes the scene; never caption it as a client or a real job.
-           Once it is in, the abstract images/website-illustration-v2.svg
-           in the Website Building card is redundant: remove it then. -->
-      <figure class="photo-slot photo-slot--wide reveal" style="aspect-ratio: 16 / 7;">
-        <div class="photo-slot__frame">
-          <p class="photo-slot__label"><strong>Photo placeholder</strong>Generated photo: a small UK business workspace in daylight, laptop and phone on a desk, no faces, no readable text or logos.<span>images/new-photos/what-we-build.jpg</span></p>
-        </div>
+      <!-- AI-generated with Higgsfield (see AGENTS.md). Never caption it
+           as a client or a real job. -->
+      <figure class="svc-photo reveal">
+        <img src="images/services/what-we-build-1600.webp" srcset="images/services/what-we-build-800.webp 800w, images/services/what-we-build-1200.webp 1200w, images/services/what-we-build-1600.webp 1600w, images/services/what-we-build-2048.webp 2048w" sizes="min(1200px, 100vw - 2.5rem)" width="2048" height="896" loading="lazy" decoding="async" alt="Hands in a work jacket with a hi-vis sleeve resting on a laptop on a kitchen worktop, with a phone, keys and a mug of tea beside it.">
       </figure>
 
       <div class="svc-grid">
@@ -461,9 +453,6 @@
         </article>
 
         <article class="svc-card reveal" data-glow>
-          <div class="svc-card__media">
-            <img src="images/website-illustration-v2.svg" alt="Abstract illustration of a modern website mockup" loading="lazy">
-          </div>
           <div class="svc-card__body">
             <div class="svc-card__meta"><span class="tag">Website Building</span></div>
             <h3>A site built to convert, not just exist</h3>
@@ -1004,9 +993,9 @@
       <div class="about__copy reveal">
         <p class="eyebrow">About</p>
         <h2 id="about-heading">Hi, I&rsquo;m Tom</h2>
-        <!-- TODO (Tom): a short first-person paragraph. This is the only
-             first-person copy on the site; everything else says "we". -->
-        <p class="about__todo">TODO for Tom: a short first-person paragraph about who you are and why you started Avora.</p>
+        <!-- Tom's own words. This is the only first-person copy on the
+             site; everything else says "we". -->
+        <p class="about__text">Hi, I&rsquo;m Tom. I started Avora Systems to give small UK businesses the kind of website and automation that usually only bigger firms can afford. I build every project myself with the help of AI, which lets me work faster and keep costs down, and I check everything by hand before it goes live. From the first audit call to launch, you deal with one person who knows your business and your system inside out. Alongside Avora I study Business Management at Loughborough University and compete for Great Britain in athletics, so I know exactly what a few hours back each week is worth.</p>
       </div>
     </div>
   </section>
