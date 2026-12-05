@@ -8,7 +8,7 @@
 
 The site is still fundamentally static HTML/CSS/vanilla JS — there is no server, no templating, no app-wide framework. A small Vite/React build produces one additional island (the hero's "Avora System" visual) that is mounted into that static HTML; everything else stays vanilla by design, per the architecture note below.
 
-- `index.html` — the one-page site (hero, "how it works", problems, services, "what I could build for you", "see it in action", website styles, CTA, contact form, footer).
+- `index.html` — the one-page site (hero, "how it works", problems, services, "what we could build for you", "see it in action", website styles, CTA, contact form, footer).
 - `privacy.html`, `terms.html`, `refund-policy.html`, `cookies.html` — legal pages, share the header/overlay/footer markup and `css/styles.css`.
 - `css/styles.css` — all styling. Light theme: near-black ink (`--ink`) on white/off-white paper, one accent (brand blue `--accent: #2563eb`). Type system is `--font-display` (Schibsted Grotesk), `--font-serif` (Newsreader italic — accent phrase only), `--font-body` (Inter). Radii: pills `999px`, media/cards `12px`. The one deliberately dark surface on the site is the Avora System hero panel (`src/hero/hero.css`), a restrained exception rather than a site-wide inversion.
 - `fonts/` — three self-hosted variable `.woff2` files, preloaded from `<head>`.
