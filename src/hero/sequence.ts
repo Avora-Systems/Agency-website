@@ -44,7 +44,7 @@ export const BRANCHES: Branch[] = [
   { id: "whatsapp", label: "WhatsApp", from: STATIONS[1]!.position, to: [16, 74], duringIndex: 1 },
   { id: "email", label: "Email", from: STATIONS[1]!.position, to: [44, 77], duringIndex: 1 },
   { id: "documents", label: "Documents", from: STATIONS[2]!.position, to: [69, 6], duringIndex: 2 },
-  { id: "invoicing", label: "Invoicing", from: STATIONS[4]!.position, to: [79, 9], duringIndex: 4 },
+  { id: "reminders", label: "Reminders", from: STATIONS[4]!.position, to: [79, 9], duringIndex: 4 },
 ];
 
 /** A faint, always-present backbone connecting the first and last station

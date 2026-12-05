@@ -2,7 +2,7 @@
 
 ## Project
 
-**Avora Systems** marketing site — a single-page site for a UK small-business agency offering AI automation (lead response, document handling, scheduling, invoicing) and website building. Primary call to action throughout is booking a free automation audit by scrolling to the contact form, which feeds an AI scheduling automation.
+**Avora Systems** marketing site — a single-page site for a UK small-business agency offering AI automation (lead response, document handling, scheduling) and website building. Primary call to action throughout is booking a free automation audit by scrolling to the contact form, which feeds an AI scheduling automation.
 
 ## Stack
 
@@ -28,7 +28,7 @@ The site is still fundamentally static HTML/CSS/vanilla JS — there is no serve
 
 ## Key integrations
 
-- **Contact form** (`js/script.js`): posts JSON (`name`, `email`, `message`, `source`) to an n8n webhook. No server code in this repo — the webhook is external.
+- **Contact form** (`js/script.js`): posts JSON (`name`, `email`, `message`, `turnstileToken`) to `/api/contact`, handled by the Worker in `worker/` (Cloudflare Turnstile verification, Durable Object rate limiting). The Turnstile script, frame and connect origins are the only third-party entries the CSP in `_headers` allows.
 - **Booking CTA**: scrolls to the `#contact` form. Primary CTAs render as a filled pill `.btn.btn--primary` with a magnetic hover pull; secondary/nav links use the animated-underline `.text-link` style.
 - **No video embeds / no cookie banner**: illustrative animations only (CSS/GSAP), so the site sets no non-essential cookies.
 
@@ -36,7 +36,7 @@ The site is still fundamentally static HTML/CSS/vanilla JS — there is no serve
 
 Several sections follow the same shape: real, complete content in the HTML (works with zero JS), enhanced into an interactive switcher only once `js/script.js` runs and adds an `is-enhanced` class:
 
-- **Automation examples** (`#build`): `.build-switcher` — without JS, it's the full vertical list of five examples (as it always was). With JS, a tab rail (`[data-build-tab]`) switches between them (`[data-build-item]`), same single stage.
+- **Automation examples** (`#build`): `.build-switcher` — without JS, it's the full vertical list of four examples (as it always was). With JS, a tab rail (`[data-build-tab]`) switches between them (`[data-build-item]`), same single stage.
 - **Website styles** (`#styles`): `.style-switcher` — without JS, the original horizontal-scroll gallery of four style concepts. With JS, tabs plus one "browser mockup" frame (`.browser-chrome`) crossfade between the same four images.
 
 **Important CSS detail**: inactive items in both switchers are hidden with `opacity: 0; visibility: hidden; position: absolute` rather than `display: none`. Chromium has been observed to never paint a `loading="lazy"` `<img>` whose ancestor toggles `display: none → block/grid` via a stylesheet rule, even after the image has fully decoded (`naturalWidth` is correct, it just never composites). Toggling opacity/visibility instead avoids that failure mode entirely. If you add another switcher like these, follow the same pattern rather than `display: none`.

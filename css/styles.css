@@ -1240,23 +1240,6 @@ p {
   font-size: 0.99rem;
 }
 
-/* third card spans full width as a horizontal split */
-.svc-card--wide {
-  grid-column: 1 / -1;
-  flex-direction: row;
-}
-
-.svc-card--wide .svc-card__media {
-  flex: 0 0 46%;
-  aspect-ratio: auto;
-  border-bottom: 0;
-  border-right: 1px solid var(--line);
-}
-
-.svc-card--wide .svc-card__body {
-  align-self: center;
-}
-
 /* ============================================================
    What I could build for you — numbered chapter list
    ============================================================ */
@@ -2198,17 +2181,6 @@ p {
 
   .svc-grid {
     grid-template-columns: 1fr;
-  }
-
-  .svc-card--wide {
-    flex-direction: column;
-  }
-
-  .svc-card--wide .svc-card__media {
-    flex-basis: auto;
-    aspect-ratio: 16 / 9;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
   }
 
   .showcase-grid {

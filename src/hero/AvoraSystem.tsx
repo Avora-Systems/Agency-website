@@ -137,7 +137,7 @@ export function AvoraSystem({ phase, progress, motionEnabled, compact }: AvoraSy
     return () => tweens.forEach((t) => t?.kill());
   }, [motionEnabled]);
 
-  // The branch paths (WhatsApp/Email off AI, Documents off CRM, Invoicing
+  // The branch paths (WhatsApp/Email off AI, Documents off CRM, Reminders
   // off Booked): a brief, partial reveal while their parent station is
   // active, suggesting more of the business is connected than the one path
   // being told right now — never more than two lit at once.
