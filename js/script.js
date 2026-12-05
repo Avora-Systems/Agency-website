@@ -173,7 +173,7 @@
     };
 
     window.onTurnstileExpired = function () {
-      errorEl.textContent = "Verification expired — please tick the box again before sending.";
+      errorEl.textContent = "Verification expired. Please tick the box again before sending.";
       errorEl.hidden = false;
       resetTurnstile();
     };
