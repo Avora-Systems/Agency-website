@@ -33,3 +33,7 @@ vite.config.ts
 # as a static file. Secrets live in Worker secrets, never in this source.
 worker
 worker/**
+
+# Prompt files and notes for Claude Code, never public
+docs
+docs/**
