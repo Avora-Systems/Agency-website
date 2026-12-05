@@ -90,6 +90,7 @@
 <nav class="nav-overlay" id="nav-overlay" aria-label="Primary">
   <div class="nav-overlay__spacer"></div>
   <div class="nav-overlay__links">
+    <a href="#work">Work</a>
     <a href="#how-it-works">How it works</a>
     <a href="#services">What we build</a>
     <a href="#build">What we could build for you</a>
@@ -215,6 +216,92 @@
       <span class="hero__scroll-label">Scroll</span>
       <span class="hero__scroll-line"></span>
       <svg class="hero__scroll-arrow" viewBox="0 0 12 12" fill="none"><path d="M6 1v9M2.5 6.5 6 10l3.5-3.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </section>
+
+  <section class="section work" id="work" aria-labelledby="work-heading">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-heading">This is what we build</h2>
+        <p class="section-lede">A website we designed and built for Morgan Stratton Chartered Surveyors, shown here with the client&rsquo;s permission.</p>
+      </div>
+
+      <div class="work-case reveal" data-work>
+        <nav class="work-case__tabs" aria-label="Morgan Stratton website pages">
+          <a class="work-case__tab is-active" href="#work-shot-1" data-work-tab="1">Homepage</a>
+          <a class="work-case__tab" href="#work-shot-2" data-work-tab="2">Coverage checker</a>
+          <a class="work-case__tab" href="#work-shot-3" data-work-tab="3">Survey chooser</a>
+          <a class="work-case__tab" href="#work-shot-4" data-work-tab="4">Market insights</a>
+        </nav>
+
+        <div class="work-case__stage">
+          <div class="work-case__desktop">
+            <div class="browser-chrome" aria-hidden="true">
+              <span class="browser-chrome__dot"></span>
+              <span class="browser-chrome__dot"></span>
+              <span class="browser-chrome__dot"></span>
+              <span class="browser-chrome__url" data-work-url>morganstratton.co.uk</span>
+              <span class="browser-chrome__badge">Live client site</span>
+            </div>
+            <div class="work-case__screens">
+              <figure class="work-shot is-active" id="work-shot-1" data-work-item="1" data-url="morganstratton.co.uk">
+                <div class="work-shot__viewport work-shot__viewport--scroll" data-work-scroll tabindex="0" role="region" aria-label="Morgan Stratton homepage, full length">
+                  <img src="images/work/morgan-stratton/homepage.webp" width="1200" height="4159" loading="lazy" decoding="async" alt="The Morgan Stratton homepage at desktop width, from the headline &lsquo;Know the house before you buy it&rsquo; down through the postcode coverage map, the RICS credentials bar, the survey services, the &lsquo;Which survey is right for you?&rsquo; chooser and the four-step process.">
+                </div>
+                <figcaption class="work-shot__caption">Homepage, desktop</figcaption>
+              </figure>
+              <figure class="work-shot" id="work-shot-2" data-work-item="2" data-url="morganstratton.co.uk">
+                <div class="work-shot__viewport">
+                  <img src="images/work/morgan-stratton/coverage-checker.webp" width="1200" height="467" loading="lazy" decoding="async" alt="The coverage checker: a postcode field with a Check button, beside a map of the areas covered from Truro, Exeter, Lymington, Winchester and Crowthorne.">
+                </div>
+                <figcaption class="work-shot__caption">Postcode coverage checker</figcaption>
+              </figure>
+              <figure class="work-shot" id="work-shot-3" data-work-item="3" data-url="morganstratton.co.uk">
+                <div class="work-shot__viewport work-shot__viewport--scroll" data-work-scroll tabindex="0" role="region" aria-label="Morgan Stratton survey chooser">
+                  <img src="images/work/morgan-stratton/survey-chooser.webp" width="1200" height="1072" loading="lazy" decoding="async" alt="The &lsquo;Which survey is right for you?&rsquo; chooser: five property types to pick from on the left, and on the right the recommended survey, an RICS Level 3 Building Survey, with who it suits and what it includes.">
+                </div>
+                <figcaption class="work-shot__caption">Survey chooser</figcaption>
+              </figure>
+              <figure class="work-shot" id="work-shot-4" data-work-item="4" data-url="morganstratton.co.uk/insights">
+                <div class="work-shot__viewport">
+                  <img src="images/work/morgan-stratton/market-insights.webp" width="676" height="382" loading="lazy" decoding="async" alt="A market insights card for Devon showing the average price, the change on the year, sales recorded and a twelve-month price chart, drawn from HM Land Registry data.">
+                </div>
+                <figcaption class="work-shot__caption">Market insights</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <figure class="work-phone">
+            <div class="work-phone__frame">
+              <img src="images/work/morgan-stratton/homepage-mobile.webp" width="780" height="1688" loading="lazy" decoding="async" alt="The Morgan Stratton homepage on a phone: the headline, the Google rating, and buttons to get a quote or check coverage, with call and email buttons fixed to the bottom of the screen.">
+            </div>
+            <figcaption class="work-shot__caption">Homepage, phone</figcaption>
+          </figure>
+        </div>
+
+        <div class="work-facts">
+          <dl class="work-facts__list">
+            <div class="work-facts__item">
+              <dt>Client</dt>
+              <dd>Morgan Stratton Chartered Surveyors. Five offices, in Exeter, Winchester, Lymington, Crowthorne and Truro, covering Devon, Cornwall, Hampshire, Berkshire and Surrey.</dd>
+            </div>
+            <div class="work-facts__item">
+              <dt>What we built</dt>
+              <dd>A fast, custom website with a postcode coverage checker, a survey-level chooser, live Google reviews, online quotes and booking through the client&rsquo;s Scafol system, and market insight pages that refresh automatically.</dd>
+            </div>
+            <div class="work-facts__item">
+              <dt>Security</dt>
+              <dd>Hardened with a content security policy and strict security headers.</dd>
+            </div>
+            <div class="work-facts__item">
+              <dt>Live since</dt>
+              <dd>30 November 2026</dd>
+            </div>
+          </dl>
+          <a class="text-link text-link--accent work-facts__link" href="https://www.morganstratton.co.uk" target="_blank" rel="noopener">Visit the live site<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+      </div>
     </div>
   </section>
 

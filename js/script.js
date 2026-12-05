@@ -492,6 +492,84 @@
   }
 
   /* ----------------------------------------------------------
+     Selected work (#work): Morgan Stratton screenshots in one
+     browser frame. Same progressive-enhancement shape as the build
+     switcher above: without JS every screenshot is a stacked figure.
+     Long screenshots scroll on hover/focus via a CSS transform; the
+     distance and duration are measured here from the rendered image
+     so the scroll ends exactly at the bottom of the capture.
+     ---------------------------------------------------------- */
+  var workCase = document.querySelector("[data-work]");
+
+  if (workCase) {
+    var workTabs = Array.prototype.slice.call(workCase.querySelectorAll("[data-work-tab]"));
+    var workItems = Array.prototype.slice.call(workCase.querySelectorAll("[data-work-item]"));
+    var workUrlEl = workCase.querySelector("[data-work-url]");
+    var workScrollers = Array.prototype.slice.call(workCase.querySelectorAll("[data-work-scroll]"));
+
+    if (workTabs.length && workItems.length) {
+      workCase.classList.add("is-enhanced");
+      var workTablist = workCase.querySelector(".work-case__tabs");
+      if (workTablist) workTablist.setAttribute("role", "tablist");
+
+      var selectWork = function (tab) {
+        var panel = workItems[workTabs.indexOf(tab)];
+        workTabs.forEach(function (t) {
+          var on = t === tab;
+          t.classList.toggle("is-active", on);
+          t.setAttribute("aria-selected", on ? "true" : "false");
+          t.setAttribute("tabindex", on ? "0" : "-1");
+        });
+        workItems.forEach(function (item) {
+          var on = item === panel;
+          item.classList.toggle("is-active", on);
+          item.setAttribute("aria-hidden", on ? "false" : "true");
+        });
+        if (workUrlEl && panel) workUrlEl.textContent = panel.getAttribute("data-url") || "";
+      };
+
+      workTabs.forEach(function (tab, i) {
+        var panel = workItems[i];
+        tab.setAttribute("role", "tab");
+        if (panel) {
+          tab.setAttribute("aria-controls", panel.id);
+          panel.setAttribute("role", "tabpanel");
+          panel.setAttribute("aria-label", tab.textContent);
+        }
+        tab.addEventListener("click", function (e) {
+          e.preventDefault();
+          selectWork(tab);
+        });
+        tab.addEventListener("keydown", function (e) {
+          var dir = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+          if (!dir) return;
+          e.preventDefault();
+          var next = workTabs[(i + dir + workTabs.length) % workTabs.length];
+          selectWork(next);
+          next.focus();
+        });
+      });
+
+      selectWork(workCase.querySelector("[data-work-tab].is-active") || workTabs[0]);
+    }
+
+    var measureWorkScroll = function () {
+      workScrollers.forEach(function (viewport) {
+        var img = viewport.querySelector("img");
+        if (!img) return;
+        var distance = Math.max(0, img.offsetHeight - viewport.clientHeight);
+        viewport.style.setProperty("--work-scroll", -distance + "px");
+        // Roughly 260px a second, so long pages read as a slow pan.
+        viewport.style.setProperty("--work-scroll-time", Math.max(3, distance / 260).toFixed(1) + "s");
+      });
+    };
+
+    measureWorkScroll();
+    window.addEventListener("resize", measureWorkScroll);
+    window.addEventListener("load", measureWorkScroll);
+  }
+
+  /* ----------------------------------------------------------
      Website design showcase: four fully coded concept sites in one
      browser frame. Two independent layers of state:
        - which CONCEPT is showing (the four tabs)
