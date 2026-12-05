@@ -741,6 +741,12 @@ p {
   color: var(--accent);
 }
 
+.hero__client {
+  margin-top: 1.4rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
 .hero__media {
   position: relative;
 }
