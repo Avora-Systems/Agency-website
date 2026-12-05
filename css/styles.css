@@ -2137,9 +2137,14 @@ p {
 /* Initial (pre-animation) state. GSAP ScrollTrigger drives the reveal
    in js/script.js; the .is-visible rule is the fallback shown instantly
    when GSAP is unavailable or reduced motion is requested. */
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
+/* The hidden start state only applies when scripting is on, so with JS
+   off (or blocked) every .reveal element is simply visible. The CSP
+   forbids inline scripts, so a "js" class on <html> is not an option. */
+@media (scripting: enabled) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+  }
 }
 
 .reveal.is-visible {
