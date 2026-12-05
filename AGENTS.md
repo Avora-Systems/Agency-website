@@ -45,7 +45,7 @@ Several sections follow the same shape: real, complete content in the HTML (work
 
 - Section pattern in `index.html`: each `<section>` has `class="section …"`, an `id`/`aria-labelledby`, a `.wrap` container, a `.section-head` block (optional `.eyebrow` + `h2` + `.section-lede`), and reveal-on-scroll elements marked with the `reveal` class.
 - Headline accent treatment: wrap the outcome/benefit phrase in `<span class="accent-phrase">` — renders as Newsreader italic in brand blue.
-- To enable testimonials: delete the two comment-marker lines around the `<section class="testimonials">` block in `index.html`, add real quotes/names/roles, and drop a real `images/testimonial-placeholder.jpg`.
+- Testimonials: `#testimonials` in `index.html` is an empty, hidden slot reserved for the Morgan Stratton Chartered Surveyors testimonial once the client supplies it. The previous placeholder quotes were invented and have been deleted; never add a quote, name or role a real client has not given in writing. To enable it, add the real `figure.testi` markup and remove `hidden`.
 
 ## Where to look
 
