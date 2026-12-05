@@ -2510,9 +2510,16 @@ p {
   align-items: center;
 }
 
-.about .photo-slot {
+.about__photo {
   margin: 0;
   max-width: 22rem;
+}
+
+.about__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
 }
 
 .about__todo {
