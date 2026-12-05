@@ -2429,6 +2429,110 @@ p {
 }
 
 /* ============================================================
+   Photo slots (section 6 placeholders) and About
+   ------------------------------------------------------------
+   .photo-slot marks where a photo will go until it exists: a
+   dashed frame with the exact shot and file it is waiting for.
+   Each one is replaced by a real <img> once the photo arrives.
+   ============================================================ */
+
+.photo-slot {
+  margin: clamp(2.5rem, 6vh, 3.5rem) 0 0;
+  width: 100%;
+}
+
+.photo-slot__frame {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: repeating-linear-gradient(135deg, var(--paper-alt) 0 14px, #f3f4f7 14px 28px);
+  border: 1.5px dashed var(--faint);
+  border-radius: 12px;
+}
+
+.photo-slot__label {
+  max-width: 34ch;
+  margin: 0;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--body);
+}
+
+.photo-slot__label strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.photo-slot__label span {
+  display: block;
+  margin-top: 0.6rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+  color: var(--faint);
+}
+
+.photo-slot--steps {
+  aspect-ratio: 3 / 2;
+  max-width: 30rem;
+}
+
+.photo-slot--steps .photo-slot__frame {
+  padding: 0.9rem 1.2rem;
+}
+
+/* Desktop: the How it works photo sits beside the heading, a short
+   5:2 strip, so the section stays short enough to pin. */
+@media (min-width: 921px) {
+  .how-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2.5rem;
+  }
+
+  .how-head .photo-slot--steps {
+    flex: 0 0 22rem;
+    margin: 0;
+    aspect-ratio: 5 / 2;
+  }
+}
+
+.about__inner {
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.about .photo-slot {
+  margin: 0;
+  max-width: 22rem;
+}
+
+.about__todo {
+  margin-top: 1.25rem;
+  max-width: 54ch;
+  padding: 1rem 1.2rem;
+  font-size: 0.95rem;
+  color: var(--body);
+  background: #fff8e1;
+  border: 1.5px dashed #e0b33a;
+  border-radius: 8px;
+}
+
+@media (min-width: 921px) {
+  .about__inner {
+    grid-template-columns: 22rem minmax(0, 1fr);
+  }
+}
+
+/* ============================================================
    Responsive
    ============================================================ */
 
