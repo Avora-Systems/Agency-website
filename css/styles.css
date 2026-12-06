@@ -588,38 +588,8 @@ p {
   color: var(--faint);
 }
 
-.hero__stats {
-  margin: clamp(2.5rem, 6vh, 3.75rem) 0 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: clamp(1.5rem, 4vw, 3rem);
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line-soft);
-}
-
-.hero__stat dt {
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--faint);
-}
-
-.hero__stat dd {
-  margin: 0.4rem 0 0;
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.2rem;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-
-.hero__stat dd span {
-  color: var(--accent);
-}
-
 .hero__client {
-  margin-top: 1.4rem;
+  margin-top: clamp(1.75rem, 4vh, 2.5rem);
   font-size: 0.9rem;
   color: var(--ink-soft);
 }
@@ -1288,264 +1258,6 @@ p {
 }
 
 /* ============================================================
-   Showcase — animated illustrative demos
-   ============================================================ */
-
-.showcase-grid {
-  margin-top: clamp(3rem, 7vh, 5rem);
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: clamp(1.5rem, 3vw, 2.25rem);
-}
-
-.showcase-card__media {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  background: var(--media-grad);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  overflow: hidden;
-  margin-bottom: 1rem;
-  transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
-}
-
-.showcase-card:hover .showcase-card__media {
-  border-color: var(--accent-ring);
-  box-shadow: 0 22px 42px -26px rgba(var(--ink-rgb), 0.3);
-}
-
-.showcase-card h3 {
-  font-size: 1.02rem;
-  font-weight: 600;
-  letter-spacing: -0.015em;
-}
-
-/* --- chat demo ------------------------------------------------ */
-
-.chat-demo {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.55rem;
-  padding: clamp(1.1rem, 4vw, 1.6rem);
-}
-
-.chat-demo__bubble {
-  max-width: 88%;
-  padding: 0.6rem 0.9rem;
-  border-radius: 14px;
-  font-size: 0.78rem;
-  font-weight: 500;
-  line-height: 1.4;
-  opacity: 0;
-  transform: translateY(8px) scale(0.98);
-}
-
-.chat-demo__bubble--in {
-  align-self: flex-start;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  color: var(--ink-soft);
-  border-bottom-left-radius: 4px;
-}
-
-.chat-demo__bubble--typing {
-  align-self: flex-end;
-  display: flex;
-  gap: 4px;
-  padding: 0.7rem 0.9rem;
-  background: var(--accent-soft);
-  border-bottom-right-radius: 4px;
-  width: fit-content;
-}
-
-.chat-demo__bubble--typing span {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--accent);
-  opacity: 0.5;
-}
-
-.chat-demo__bubble--out {
-  align-self: flex-end;
-  background: var(--accent);
-  color: #fff;
-  border-bottom-right-radius: 4px;
-}
-
-.chat-demo__tag {
-  align-self: flex-end;
-  margin-top: 0.2rem;
-  font-size: 0.68rem;
-  font-weight: 600;
-  color: var(--faint);
-  opacity: 0;
-}
-
-/* --- document demo --------------------------------------------- */
-
-.doc-demo {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1.1rem;
-  padding: 1.5rem;
-}
-
-.doc-demo__sheet {
-  position: relative;
-  width: 44%;
-  max-width: 120px;
-  aspect-ratio: 3 / 4;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 0.9rem 0.8rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  overflow: hidden;
-  box-shadow: 0 14px 28px -20px rgba(var(--ink-rgb), 0.3);
-}
-
-.doc-demo__line {
-  display: block;
-  height: 6px;
-  border-radius: 3px;
-  background: var(--ghost);
-}
-
-.doc-demo__line--title {
-  width: 70%;
-  height: 8px;
-  background: var(--faint);
-}
-
-.doc-demo__line--short {
-  width: 45%;
-}
-
-.doc-demo__scan {
-  position: absolute;
-  left: 0;
-  right: 0;
-  height: 34%;
-  background: linear-gradient(rgba(var(--accent-rgb), 0), rgba(var(--accent-rgb), 0.16), rgba(var(--accent-rgb), 0));
-  top: -40%;
-  animation: doc-scan 2.6s ease-in-out infinite;
-}
-
-@keyframes doc-scan {
-  0% { top: -40%; }
-  50% { top: 100%; }
-  100% { top: 100%; }
-}
-
-.doc-demo__checks {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-}
-
-.doc-demo__checks li {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--faint);
-  opacity: 0.4;
-  transition: opacity 0.35s var(--ease), color 0.35s var(--ease);
-}
-
-.doc-demo__checks li svg {
-  transition: color 0.35s var(--ease);
-}
-
-.doc-demo__checks li svg {
-  color: var(--ghost);
-}
-
-.doc-demo__checks li.is-done {
-  color: var(--ink-soft);
-  opacity: 1;
-}
-
-.doc-demo__checks li.is-done svg {
-  color: var(--done);
-}
-
-/* --- calendar demo ----------------------------------------------- */
-
-.cal-demo {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1.1rem;
-  padding: 1.5rem;
-}
-
-.cal-demo__grid {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 6px;
-  width: min(78%, 220px);
-}
-
-.cal-demo__grid span {
-  aspect-ratio: 1;
-  border-radius: 5px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  transition: background 0.4s var(--ease), border-color 0.4s var(--ease);
-}
-
-.cal-demo__grid span.is-target {
-  border-color: var(--accent-ring);
-  background: var(--accent-soft);
-  position: relative;
-}
-
-.cal-demo__grid span.is-confirmed {
-  background: var(--accent);
-  border-color: var(--accent);
-}
-
-.cal-demo__confirm {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0.9rem;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--ink-soft);
-  opacity: 0;
-  transform: translateY(6px);
-  box-shadow: 0 12px 24px -16px rgba(var(--ink-rgb), 0.3);
-}
-
-.cal-demo__dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--done);
-}
-
-/* ============================================================
    CTA
    ============================================================ */
 
@@ -1994,12 +1706,6 @@ p {
 }
 
 /* ============================================================
-   Website design showcase — see css/showcase.css. Kept as a
-   separate stylesheet since it holds four independent, sizeable
-   design systems rather than site-wide rules.
-   ============================================================ */
-
-/* ============================================================
    Scroll reveal
    ============================================================ */
 
@@ -2360,11 +2066,6 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .showcase-grid {
-    grid-template-columns: 1fr;
-    max-width: 34rem;
-  }
-
   .build-item {
     grid-template-columns: 1fr;
     gap: 0.9rem;
@@ -2395,10 +2096,6 @@ p {
 
   .hero__scroll {
     display: none;
-  }
-
-  .hero__stats {
-    gap: 1.5rem 2rem;
   }
 
   .footer__inner {

@@ -66,7 +66,6 @@
 <link rel="preload" as="font" type="font/woff2" href="fonts/schibsted-grotesk-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin.woff2" crossorigin>
 <link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/showcase.css">
 <link rel="stylesheet" href="app-dist/avora-app.css">
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
@@ -87,12 +86,11 @@
   <div class="nav-overlay__spacer"></div>
   <div class="nav-overlay__links">
     <a href="#work">Client work</a>
-    <a href="#how-it-works">How it works</a>
     <a href="#services">What we build</a>
-    <a href="#build">What we could build for you</a>
-    <a href="#showcase">See it in action</a>
+    <a href="#build">Automation examples</a>
+    <a href="#how-it-works">How it works</a>
     <a href="#about">About</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact">Get in touch</a>
   </div>
   <div class="nav-overlay__foot">
     <a class="text-link text-link--accent" href="#contact">Book a free audit</a>
@@ -115,20 +113,6 @@
           </a>
           <span class="hero__note">30 minutes &middot; No obligation</span>
         </div>
-        <dl class="hero__stats reveal">
-          <div class="hero__stat">
-            <dt>Response time</dt>
-            <dd>Minutes, <span>not days</span></dd>
-          </div>
-          <div class="hero__stat">
-            <dt>Runs</dt>
-            <dd>24<span>/</span>7</dd>
-          </div>
-          <div class="hero__stat">
-            <dt>Setup</dt>
-            <dd>Done <span>for you</span></dd>
-          </div>
-        </dl>
         <a class="text-link hero__client reveal" href="#work">
           <span>Latest client: Morgan Stratton Chartered Surveyors</span>
           <svg class="arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -306,50 +290,6 @@
     </div>
   </div>
 
-  <section class="section how-it-works" id="how-it-works" aria-labelledby="how-heading">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 id="how-heading">How it works</h2>
-        <p class="section-lede">From first call to full automation, in three steps.</p>
-      </div>
-
-      <div class="how-diagram reveal" data-diagram aria-hidden="true">
-        <svg class="how-diagram__lines" viewBox="0 0 100 20" preserveAspectRatio="none">
-          <path data-diagram-line d="M16.67 10 L50 10" />
-          <path data-diagram-line d="M50 10 L83.33 10" />
-        </svg>
-        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 9%; top: 20%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 6%; top: 60%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 13%; top: 80%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 22%; top: 30%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 24%; top: 75%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--flow" data-diagram-flow style="left: 16.67%; top: 50%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--flow" data-diagram-flow style="left: 50%; top: 50%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--hub" data-diagram-hub style="left: 16.67%; top: 50%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--hub" data-diagram-hub style="left: 50%; top: 50%;"></span>
-        <span class="how-diagram__dot how-diagram__dot--hub" data-diagram-hub style="left: 83.33%; top: 50%;"></span>
-      </div>
-
-      <div class="steps">
-        <div class="step reveal">
-          <span class="step__n">01</span>
-          <h3>Free audit call</h3>
-          <p>We look at your current admin, enquiries and workflows, and show you exactly what could be running on autopilot.</p>
-        </div>
-        <div class="step reveal">
-          <span class="step__n">02</span>
-          <h3>We build it</h3>
-          <p>Using AI and modern automation tools, we build the exact system your business needs, connected to the tools you already use.</p>
-        </div>
-        <div class="step reveal">
-          <span class="step__n">03</span>
-          <h3>It runs itself</h3>
-          <p>Once live, enquiries get answered, paperwork gets filed and bookings get confirmed automatically, day and night, no extra work from you.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="section services" id="services" aria-labelledby="services-heading">
     <div class="wrap">
       <div class="section-head reveal">
@@ -383,7 +323,7 @@
               </div>
               <div class="flow-demo__node flow-demo__node--out">
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5 6.5 11.5 12.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>Replied in 41s</span>
+                <span>Reply sent</span>
               </div>
             </div>
           </div>
@@ -531,399 +471,45 @@
     </div>
   </section>
 
-  <section class="section showcase" id="showcase" aria-labelledby="showcase-heading">
+  <section class="section how-it-works" id="how-it-works" aria-labelledby="how-heading">
     <div class="wrap">
       <div class="section-head reveal">
-        <h2 id="showcase-heading">See it in action</h2>
-        <p class="section-lede">A closer look at the moment automation takes over, rebuilt here so you can watch it happen.</p>
+        <h2 id="how-heading">How it works</h2>
+        <p class="section-lede">From first call to full automation, in three steps.</p>
       </div>
 
-      <div class="showcase-grid">
-        <article class="showcase-card reveal" data-glow>
-          <div class="showcase-card__media showcase-card__media--chat" data-demo="chat" aria-hidden="true">
-            <div class="chat-demo">
-              <div class="chat-demo__bubble chat-demo__bubble--in" data-chat-el="lead">Hi, do you have space to quote a bathroom re-fit this week?</div>
-              <div class="chat-demo__bubble chat-demo__bubble--typing" data-chat-el="typing"><span></span><span></span><span></span></div>
-              <div class="chat-demo__bubble chat-demo__bubble--out" data-chat-el="reply">Yes! I can get you a quote. What's the best day for a quick call?</div>
-              <span class="chat-demo__tag" data-chat-el="tag">Replied in 41 seconds</span>
-            </div>
-          </div>
-          <h3>Speed Up Customer Enquiries</h3>
-        </article>
-
-        <article class="showcase-card reveal" data-glow>
-          <div class="showcase-card__media showcase-card__media--doc" data-demo="doc" aria-hidden="true">
-            <div class="doc-demo">
-              <div class="doc-demo__sheet">
-                <span class="doc-demo__line doc-demo__line--title"></span>
-                <span class="doc-demo__line"></span>
-                <span class="doc-demo__line"></span>
-                <span class="doc-demo__line doc-demo__line--short"></span>
-                <span class="doc-demo__scan" data-doc-el="scan"></span>
-              </div>
-              <ul class="doc-demo__checks">
-                <li data-doc-el="check1"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5 6.5 11.5 12.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> ID verified</li>
-                <li data-doc-el="check2"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5 6.5 11.5 12.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Details matched</li>
-                <li data-doc-el="check3"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5 6.5 11.5 12.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Filed automatically</li>
-              </ul>
-            </div>
-          </div>
-          <h3>Document Screening</h3>
-        </article>
-
-        <article class="showcase-card reveal" data-glow>
-          <div class="showcase-card__media showcase-card__media--cal" data-demo="cal" aria-hidden="true">
-            <div class="cal-demo">
-              <div class="cal-demo__grid">
-                <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-                <span></span><span></span><span></span><span class="is-target" data-cal-el="slot"></span><span></span><span></span><span></span>
-              </div>
-              <div class="cal-demo__confirm" data-cal-el="confirm">
-                <span class="cal-demo__dot"></span> Booking confirmed &middot; Thu 10:30
-              </div>
-            </div>
-          </div>
-          <h3>Scheduling</h3>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section showcase-section" id="styles" aria-labelledby="styles-heading">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow">Design concepts</p>
-        <h2 id="styles-heading">Four directions, four different websites</h2>
-        <p class="section-lede">Illustrative design directions, coded and working, to show the range Avora can design in. These are demonstration concepts, not case studies or previous client work.</p>
+      <div class="how-diagram reveal" data-diagram aria-hidden="true">
+        <svg class="how-diagram__lines" viewBox="0 0 100 20" preserveAspectRatio="none">
+          <path data-diagram-line d="M16.67 10 L50 10" />
+          <path data-diagram-line d="M50 10 L83.33 10" />
+        </svg>
+        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 9%; top: 20%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 6%; top: 60%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 13%; top: 80%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 22%; top: 30%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--scatter" data-diagram-scatter style="left: 24%; top: 75%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--flow" data-diagram-flow style="left: 16.67%; top: 50%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--flow" data-diagram-flow style="left: 50%; top: 50%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--hub" data-diagram-hub style="left: 16.67%; top: 50%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--hub" data-diagram-hub style="left: 50%; top: 50%;"></span>
+        <span class="how-diagram__dot how-diagram__dot--hub" data-diagram-hub style="left: 83.33%; top: 50%;"></span>
       </div>
 
-      <div class="showcase-demo" data-showcase>
-        <div class="showcase-demo__tabs" data-showcase-tabs role="tablist" aria-label="Website design concepts">
-          <button type="button" class="showcase-demo__tab is-active" data-showcase-tab="editorial" role="tab" aria-selected="true">
-            <span class="showcase-demo__tab-name">Editorial</span>
-            <span class="showcase-demo__tab-sub">Architecture &amp; interiors</span>
-          </button>
-          <button type="button" class="showcase-demo__tab" data-showcase-tab="bold" role="tab" aria-selected="false">
-            <span class="showcase-demo__tab-name">Bold</span>
-            <span class="showcase-demo__tab-sub">Construction &amp; engineering</span>
-          </button>
-          <button type="button" class="showcase-demo__tab" data-showcase-tab="corporate" role="tab" aria-selected="false">
-            <span class="showcase-demo__tab-name">Corporate</span>
-            <span class="showcase-demo__tab-sub">Advisory &amp; consultancy</span>
-          </button>
-          <button type="button" class="showcase-demo__tab" data-showcase-tab="warm" role="tab" aria-selected="false">
-            <span class="showcase-demo__tab-name">Warm</span>
-            <span class="showcase-demo__tab-sub">Bespoke joinery</span>
-          </button>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step__n">01</span>
+          <h3>Free audit call</h3>
+          <p>We look at your current admin, enquiries and workflows, and show you exactly what could be running on autopilot.</p>
         </div>
-
-        <div class="browser-chrome" aria-hidden="true">
-          <span class="browser-chrome__dot"></span>
-          <span class="browser-chrome__dot"></span>
-          <span class="browser-chrome__dot"></span>
-          <span class="browser-chrome__url" data-showcase-url>Editorial design concept</span>
-          <span class="browser-chrome__badge">Illustrative only</span>
+        <div class="step reveal">
+          <span class="step__n">02</span>
+          <h3>We build it</h3>
+          <p>Using AI and modern automation tools, we build the exact system your business needs, connected to the tools you already use.</p>
         </div>
-
-        <div class="showcase-demo__frame">
-
-          <!-- ============================================================
-               EDITORIAL — architecture & interiors design concept
-               ============================================================ -->
-          <div class="concept concept--editorial is-active" data-showcase-concept="editorial" data-url="Editorial design concept">
-            <nav class="concept__nav">
-              <span class="concept__wordmark">STUDIO CONCEPT</span>
-              <span class="concept__nav-links">
-                <a href="#">Work</a>
-                <a href="#">Studio</a>
-                <a href="#">Journal</a>
-              </span>
-              <a href="#" class="concept__nav-cta">Contact</a>
-            </nav>
-
-            <div class="concept__pages" data-concept-pages>
-              <section class="concept__page concept__page--hero is-active" data-concept-page>
-                <img class="concept__hero-bg" src="images/showcase/editorial-hero.jpg" alt="Minimalist concrete and timber house at dusk, set into a hillside" loading="lazy" decoding="async">
-                <div class="concept__scrim"></div>
-                <div class="concept__hero-copy">
-                  <p class="concept__eyebrow">Architecture &amp; interiors</p>
-                  <h3>Spaces held in<br>quiet tension.</h3>
-                  <p class="concept__lede">An architecture and interiors studio working across residential and cultural projects.</p>
-                  <a href="#" class="concept__link">View selected work &rarr;</a>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--project" data-concept-page>
-                <div class="concept__project-media">
-                  <img src="images/showcase/editorial-project.jpg" alt="Minimalist living room with polished concrete floor and large format windows" loading="lazy" decoding="async">
-                </div>
-                <div class="concept__project-copy">
-                  <p class="concept__eyebrow">Featured project 01</p>
-                  <h3>Residential Concept</h3>
-                  <p class="concept__meta">Private residence</p>
-                  <p class="concept__body">A concrete and timber residence set into a hillside, designed around light and material honesty.</p>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--studio" data-concept-page>
-                <div class="concept__studio-intro">
-                  <p class="concept__eyebrow">Studio</p>
-                  <p class="concept__body concept__body--lg">This studio direction is defined by restraint, material clarity and a close relationship to landscape.</p>
-                </div>
-                <div class="concept__studio-projects">
-                  <figure>
-                    <img src="images/showcase/editorial-detail.jpg" alt="Timber and stone staircase in a modern minimalist house" loading="lazy" decoding="async">
-                    <figcaption>Selected project 02</figcaption>
-                  </figure>
-                  <figure>
-                    <img src="images/showcase/editorial-hero.jpg" alt="Minimalist concrete and timber house at dusk" loading="lazy" decoding="async">
-                    <figcaption>Selected project 03</figcaption>
-                  </figure>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--cta" data-concept-page>
-                <h3>Let&rsquo;s talk about<br>your project.</h3>
-                <a href="#" class="concept__link concept__link--lg">Start the conversation &rarr;</a>
-                <div class="concept__foot">
-                  <span>Illustrative example only</span>
-                  <span>Instagram</span>
-                </div>
-              </section>
-            </div>
-
-            <div class="concept__dots" data-concept-dots aria-hidden="true">
-              <button data-page="0" class="is-active" aria-label="Hero"></button>
-              <button data-page="1" aria-label="Featured project"></button>
-              <button data-page="2" aria-label="Studio"></button>
-              <button data-page="3" aria-label="Contact"></button>
-            </div>
-          </div>
-
-          <!-- ============================================================
-               BOLD — construction & engineering design concept
-               ============================================================ -->
-          <div class="concept concept--bold" data-showcase-concept="bold" data-url="Bold design concept">
-            <nav class="concept__nav">
-              <span class="concept__wordmark">CONSTRUCTION CONCEPT</span>
-              <span class="concept__nav-links">
-                <a href="#">Projects</a>
-                <a href="#">Services</a>
-                <a href="#">Approach</a>
-              </span>
-              <a href="#" class="concept__nav-cta">Start a project</a>
-            </nav>
-
-            <div class="concept__pages" data-concept-pages>
-              <section class="concept__page concept__page--hero is-active" data-concept-page>
-                <img class="concept__hero-bg" src="images/showcase/bold-hero.jpg" alt="Modern steel and glass building under construction at dusk with a crane silhouette" loading="lazy" decoding="async">
-                <div class="concept__scrim"></div>
-                <div class="concept__hero-copy">
-                  <h3>WE BUILD<br>WHAT <span>LASTS.</span></h3>
-                  <p class="concept__lede">Structural engineering and design-build for ambitious construction projects.</p>
-                  <a href="#" class="concept__cta">View our work</a>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--gallery" data-concept-page>
-                <p class="concept__eyebrow">Selected work</p>
-                <div class="concept__gallery">
-                  <figure>
-                    <img src="images/showcase/bold-project.jpg" alt="Raw concrete and steel structural details on a construction site" loading="lazy" decoding="async">
-                    <figcaption>Project 01: Structural Steel</figcaption>
-                  </figure>
-                  <figure>
-                    <img src="images/showcase/bold-materials.jpg" alt="Steel beams and structural joints on a construction site" loading="lazy" decoding="async">
-                    <figcaption>Project 02: Design &amp; Build</figcaption>
-                  </figure>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--split" data-concept-page>
-                <ol class="concept__numbered">
-                  <li><span>01</span>Structural Engineering</li>
-                  <li><span>02</span>Design &amp; Build</li>
-                  <li><span>03</span>Fit-Out &amp; Refurbishment</li>
-                  <li><span>04</span>Groundworks</li>
-                </ol>
-                <div class="concept__stats">
-                  <div><strong>PRECISION</strong><span>Engineered to spec</span></div>
-                  <div><strong>SPEED</strong><span>Built to schedule</span></div>
-                  <div><strong>SAFETY</strong><span>Zero-compromise sites</span></div>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--cta" data-concept-page>
-                <h3>TELL US WHAT<br>YOU&rsquo;RE BUILDING.</h3>
-                <a href="#" class="concept__cta">Get in touch</a>
-                <div class="concept__foot">
-                  <span>Illustrative example only</span>
-                  <span>Construction &amp; engineering</span>
-                </div>
-              </section>
-            </div>
-
-            <div class="concept__dots" data-concept-dots aria-hidden="true">
-              <button data-page="0" class="is-active" aria-label="Hero"></button>
-              <button data-page="1" aria-label="Selected work"></button>
-              <button data-page="2" aria-label="Services and stats"></button>
-              <button data-page="3" aria-label="Contact"></button>
-            </div>
-          </div>
-
-          <!-- ============================================================
-               CORPORATE — B2B advisory & consultancy design concept
-               ============================================================ -->
-          <div class="concept concept--corporate" data-showcase-concept="corporate" data-url="Corporate design concept">
-            <nav class="concept__nav">
-              <span class="concept__wordmark">Advisory Concept</span>
-              <span class="concept__nav-links">
-                <a href="#">Services</a>
-                <a href="#">Insights</a>
-                <a href="#">About</a>
-              </span>
-              <a href="#" class="concept__nav-cta">Book a consultation</a>
-            </nav>
-
-            <div class="concept__pages" data-concept-pages>
-              <section class="concept__page concept__page--hero-split is-active" data-concept-page>
-                <div class="concept__hero-copy">
-                  <p class="concept__eyebrow">Strategy &amp; advisory</p>
-                  <h3>Clarity for complex decisions.</h3>
-                  <p class="concept__lede">This advisory concept is built for ambitious, founder-led businesses navigating strategy, transactions and growth.</p>
-                  <a href="#" class="concept__cta">Speak to our team</a>
-                </div>
-                <div class="concept__hero-media">
-                  <img src="images/showcase/corporate-hero.jpg" alt="Minimalist corporate office interior with a glass meeting room" loading="lazy" decoding="async">
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--services" data-concept-page>
-                <p class="concept__eyebrow">How we help</p>
-                <div class="concept__service-grid">
-                  <div class="concept__service-card">
-                    <h4>Strategy Advisory</h4>
-                    <p>Clear, evidence-led direction for boards navigating growth or change.</p>
-                  </div>
-                  <div class="concept__service-card">
-                    <h4>Transaction Support</h4>
-                    <p>Due diligence and deal structuring for acquisitions and investment.</p>
-                  </div>
-                  <div class="concept__service-card">
-                    <h4>Risk &amp; Compliance</h4>
-                    <p>Practical frameworks that hold up under real scrutiny.</p>
-                  </div>
-                  <div class="concept__service-card">
-                    <h4>Growth Planning</h4>
-                    <p>Operational plans built around what a business can actually deliver.</p>
-                  </div>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--trust" data-concept-page>
-                <p class="concept__trust-line">Trusted by founder-led and private-equity-backed businesses across manufacturing, healthcare, technology and professional services.</p>
-                <div class="concept__tags">
-                  <span>Manufacturing</span><span>Healthcare</span><span>Technology</span><span>Professional Services</span>
-                </div>
-                <p class="concept__eyebrow concept__eyebrow--pad">Latest thinking</p>
-                <div class="concept__insights">
-                  <article><span class="concept__insight-meta">Strategy &middot; 5 min read</span><h4>Preparing for a successful exit</h4></article>
-                  <article><span class="concept__insight-meta">Operations &middot; 4 min read</span><h4>Building resilient supply chains</h4></article>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--cta" data-concept-page>
-                <h3>Start a conversation.</h3>
-                <a href="#" class="concept__cta">Book a consultation</a>
-                <div class="concept__foot">
-                  <span>Illustrative example only</span>
-                  <span>Professional services concept</span>
-                </div>
-              </section>
-            </div>
-
-            <div class="concept__dots" data-concept-dots aria-hidden="true">
-              <button data-page="0" class="is-active" aria-label="Hero"></button>
-              <button data-page="1" aria-label="Services"></button>
-              <button data-page="2" aria-label="Credibility and insights"></button>
-              <button data-page="3" aria-label="Contact"></button>
-            </div>
-          </div>
-
-          <!-- ============================================================
-               WARM — bespoke joinery design concept
-               ============================================================ -->
-          <div class="concept concept--warm" data-showcase-concept="warm" data-url="Warm design concept">
-            <nav class="concept__nav">
-              <span class="concept__wordmark">Joinery Concept</span>
-              <span class="concept__nav-links">
-                <a href="#">Work</a>
-                <a href="#">Services</a>
-                <a href="#">About</a>
-              </span>
-              <a href="#" class="concept__nav-cta">Get a quote</a>
-            </nav>
-
-            <div class="concept__pages" data-concept-pages>
-              <section class="concept__page concept__page--hero-split is-active" data-concept-page>
-                <div class="concept__hero-copy">
-                  <h3>Handmade joinery, built to last generations.</h3>
-                  <p class="concept__lede">Bespoke kitchens, staircases and fitted furniture, crafted by hand in a small workshop.</p>
-                  <a href="#" class="concept__cta">Get a quote</a>
-                </div>
-                <div class="concept__hero-media">
-                  <img src="images/showcase/warm-hero.jpg" alt="Handcrafted oak kitchen with bespoke wooden cabinetry" loading="lazy" decoding="async">
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--warmwork" data-concept-page>
-                <ul class="concept__service-rows">
-                  <li><span>Kitchens</span>Bespoke, hand-built around your space</li>
-                  <li><span>Staircases</span>Curved, straight or floating designs</li>
-                  <li><span>Fitted furniture</span>Wardrobes, shelving and window seats</li>
-                  <li><span>Restoration</span>Careful repair of period joinery</li>
-                </ul>
-                <div class="concept__gallery concept__gallery--warm">
-                  <figure>
-                    <img src="images/showcase/warm-project.jpg" alt="Bespoke curved wooden staircase with oak handrail" loading="lazy" decoding="async">
-                    <figcaption>Curved staircase</figcaption>
-                  </figure>
-                  <figure>
-                    <img src="images/showcase/warm-workshop.jpg" alt="Carpenter's workshop with hand tools and warm light" loading="lazy" decoding="async">
-                    <figcaption>Our workshop</figcaption>
-                  </figure>
-                </div>
-              </section>
-
-              <section class="concept__page concept__page--warmtrust" data-concept-page>
-                <div class="concept__badges">
-                  <span>Traditional joinery techniques</span>
-                  <span>Fully insured</span>
-                  <span>FSC-certified timber</span>
-                  <span>Free design consultation</span>
-                </div>
-                <p class="concept__eyebrow">About the workshop</p>
-                <p class="concept__body concept__body--lg">We&rsquo;re a small team of joiners working from a converted barn workshop, building furniture and fittings meant to be used for decades, not years.</p>
-              </section>
-
-              <section class="concept__page concept__page--cta" data-concept-page>
-                <h3>Ready to start your project?</h3>
-                <a href="#" class="concept__cta">Get a quote</a>
-                <div class="concept__foot">
-                  <span>Illustrative example only</span>
-                  <span>Bespoke joinery concept</span>
-                </div>
-              </section>
-            </div>
-
-            <div class="concept__dots" data-concept-dots aria-hidden="true">
-              <button data-page="0" class="is-active" aria-label="Hero"></button>
-              <button data-page="1" aria-label="Services and work"></button>
-              <button data-page="2" aria-label="About"></button>
-              <button data-page="3" aria-label="Contact"></button>
-            </div>
-          </div>
-
+        <div class="step reveal">
+          <span class="step__n">03</span>
+          <h3>It runs itself</h3>
+          <p>Once live, enquiries get answered, paperwork gets filed and bookings get confirmed automatically, day and night, no extra work from you.</p>
         </div>
       </div>
     </div>
