@@ -4,7 +4,5 @@ export * from "./SplitText";
 export * from "./MagneticButton";
 export * from "./ParallaxImage";
 export * from "./PinnedSection";
-export * from "./SceneCanvas";
-export * from "./Model";
 export * from "./CustomCursor";
 export * from "./PageTransition";
