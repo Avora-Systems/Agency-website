@@ -1087,22 +1087,26 @@ p {
   margin-top: clamp(3rem, 7vh, 5rem);
 }
 
+/* Rail | text | image on one row. The markup order is rail, image, text,
+   so every child is pinned to row 1; without that, auto-placement drops
+   the text onto a second row under the image. */
 .build-item {
   display: grid;
-  grid-template-columns: minmax(0, 7rem) minmax(0, 1fr) minmax(0, 13rem);
+  grid-template-columns: minmax(0, 6rem) minmax(0, 1fr) minmax(0, 0.9fr);
   gap: clamp(0.75rem, 4vw, 3rem);
   padding: clamp(2rem, 5vw, 3.25rem) 0;
   border-top: 1px solid var(--line);
-  align-items: start;
+  align-items: center;
 }
 
 .build-item__body {
   grid-column: 2;
+  grid-row: 1;
 }
 
 .build-item__media {
   grid-column: 3;
-  align-self: center;
+  grid-row: 1;
 }
 
 .build-item__media img {
@@ -1120,6 +1124,8 @@ p {
 
 .build-item__rail {
   grid-column: 1;
+  grid-row: 1;
+  align-self: start;
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
@@ -2075,11 +2081,16 @@ p {
   .build-item__body,
   .build-item__media {
     grid-column: 1;
+    grid-row: auto;
   }
 
+  /* Stacked: full-width image first, then the number and the text. */
   .build-item__media {
-    order: 1;
-    max-width: 22rem;
+    order: -1;
+  }
+
+  .build-item__media img {
+    aspect-ratio: 16 / 9;
   }
 
   .build-item__rail {
