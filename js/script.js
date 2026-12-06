@@ -87,7 +87,7 @@
     });
   } else {
     gsap.registerPlugin(ScrollTrigger);
-    gsap.set(revealEls, { opacity: 0, y: 24 });
+    gsap.set(revealEls, { opacity: 0, y: 12 });
 
     ScrollTrigger.batch(".reveal", {
       start: "top 88%",
@@ -96,9 +96,9 @@
         gsap.to(batch, {
           opacity: 1,
           y: 0,
-          duration: 0.7,
+          duration: 0.5,
           ease: "power2.out",
-          stagger: 0.09,
+          stagger: 0.06,
           overwrite: true
         });
       }
@@ -233,86 +233,6 @@
   }
 
   /* ----------------------------------------------------------
-     Scroll progress bar
-     ---------------------------------------------------------- */
-  var progressBar = document.getElementById("progress-bar");
-
-  if (progressBar) {
-    var updateProgress = function () {
-      var doc = document.documentElement;
-      var max = doc.scrollHeight - doc.clientHeight;
-      var pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
-      progressBar.style.width = pct + "%";
-    };
-    updateProgress();
-    window.addEventListener("scroll", updateProgress, { passive: true });
-    window.addEventListener("resize", updateProgress);
-  }
-
-  /* ----------------------------------------------------------
-     Custom cursor (desktop, fine pointer, motion allowed only)
-     ---------------------------------------------------------- */
-  var canUseFineCursor =
-    !reduceMotion && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-
-  if (canUseFineCursor) {
-    var cursorDot = document.getElementById("cursor-dot");
-    var cursorRing = document.getElementById("cursor-ring");
-
-    if (cursorDot && cursorRing) {
-      document.documentElement.classList.add("has-custom-cursor");
-
-      var ringX = 0,
-        ringY = 0,
-        mouseX = 0,
-        mouseY = 0;
-
-      window.addEventListener(
-        "mousemove",
-        function (e) {
-          mouseX = e.clientX;
-          mouseY = e.clientY;
-          cursorDot.style.transform = "translate(" + mouseX + "px," + mouseY + "px)";
-        },
-        { passive: true }
-      );
-
-      var tickCursor = function () {
-        ringX += (mouseX - ringX) * 0.18;
-        ringY += (mouseY - ringY) * 0.18;
-        cursorRing.style.transform = "translate(" + ringX + "px," + ringY + "px)";
-        requestAnimationFrame(tickCursor);
-      };
-      requestAnimationFrame(tickCursor);
-
-      var hoverTargets = "a, button, [data-glow], [data-magnetic], .avora-core";
-      document.addEventListener("mouseover", function (e) {
-        if (e.target.closest(hoverTargets)) cursorRing.classList.add("is-active");
-      });
-      document.addEventListener("mouseout", function (e) {
-        if (e.target.closest(hoverTargets)) cursorRing.classList.remove("is-active");
-      });
-    }
-  }
-
-  /* ----------------------------------------------------------
-     Magnetic buttons — CTA nudges toward the cursor on hover
-     ---------------------------------------------------------- */
-  if (!reduceMotion) {
-    document.querySelectorAll("[data-magnetic]").forEach(function (el) {
-      el.addEventListener("mousemove", function (e) {
-        var rect = el.getBoundingClientRect();
-        var x = e.clientX - rect.left - rect.width / 2;
-        var y = e.clientY - rect.top - rect.height / 2;
-        el.style.transform = "translate(" + x * 0.28 + "px," + y * 0.4 + "px)";
-      });
-      el.addEventListener("mouseleave", function () {
-        el.style.transform = "";
-      });
-    });
-  }
-
-  /* ----------------------------------------------------------
      Cursor-tracked glow on cards ([data-glow])
      ---------------------------------------------------------- */
   if (!reduceMotion && window.matchMedia("(hover: hover)").matches) {
@@ -342,10 +262,10 @@
     gsap.set(heroSplit.lines, { yPercent: 110 });
     gsap.to(heroSplit.lines, {
       yPercent: 0,
-      duration: 1,
+      duration: 0.8,
       ease: "power3.out",
-      stagger: 0.08,
-      delay: 0.15
+      stagger: 0.06,
+      delay: 0.1
     });
   }
 
@@ -400,6 +320,14 @@
     var diagramScatter = diagram.querySelectorAll("[data-diagram-scatter]");
     var diagramHubs = diagram.querySelectorAll("[data-diagram-hub]");
     var diagramFlow = diagram.querySelectorAll("[data-diagram-flow]");
+    // Hub colours come from the palette tokens in css/styles.css, so the
+    // tween never drifts from the stylesheet.
+    var rootStyle = getComputedStyle(document.documentElement);
+    var hubColors = {
+      off: rootStyle.getPropertyValue("--ghost").trim(),
+      on: rootStyle.getPropertyValue("--accent").trim(),
+      surface: rootStyle.getPropertyValue("--surface").trim()
+    };
     var stepEls = howSection.querySelectorAll(".step");
     var mapAndClamp = function (inMin, inMax, outMin, outMax, value) {
       var mapped = gsap.utils.mapRange(inMin, inMax, outMin, outMax, value);
@@ -438,8 +366,8 @@
         gsap.set(diagramScatter, { opacity: 1 - mapAndClamp(0, 0.3, 0, 1, p) });
         gsap.set(diagramLines, { drawSVG: mapAndClamp(0.22, 0.62, 0, 100, p) + "%" });
         gsap.set(diagramHubs, {
-          borderColor: gsap.utils.interpolate("#d9dce2", "#2563eb", lit),
-          backgroundColor: gsap.utils.interpolate("#ffffff", "#2563eb", lit)
+          borderColor: gsap.utils.interpolate(hubColors.off, hubColors.on, lit),
+          backgroundColor: gsap.utils.interpolate(hubColors.surface, hubColors.on, lit)
         });
 
         var flowOpacity = mapAndClamp(0.62, 0.78, 0, 1, p);

@@ -8,9 +8,9 @@
   aspect-ratio: 1 / 0.82;
   border-radius: 20px;
   overflow: hidden;
-  background: radial-gradient(120% 130% at 30% 15%, #171b24 0%, #0b0d12 62%, #08090d 100%);
+  background: radial-gradient(120% 130% at 30% 15%, #1f2a23 0%, #141a16 62%, #0f1411 100%);
   border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 30px 70px -30px rgba(8, 9, 13, 0.55);
+  box-shadow: 0 30px 70px -30px rgba(15, 20, 17, 0.55);
 }
 
 .avora-core__status {
@@ -23,7 +23,7 @@
   align-items: flex-start;
   gap: 0.65rem;
   padding: 0.85rem 1rem;
-  background: rgba(12, 14, 19, 0.72);
+  background: rgba(18, 24, 20, 0.72);
   backdrop-filter: blur(14px);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 14px;
@@ -35,8 +35,8 @@
   height: 8px;
   margin-top: 0.3rem;
   border-radius: 50%;
-  background: #4d7fff;
-  box-shadow: 0 0 0 4px rgba(77, 127, 255, 0.22);
+  background: #6fa384;
+  box-shadow: 0 0 0 4px rgba(111, 163, 132, 0.22);
   animation: avora-status-pulse 1.8s ease-in-out infinite;
 }
 
@@ -102,7 +102,7 @@
   aspect-ratio: 1;
   transform: translate(-50%, -50%) rotateX(var(--tilt-x-far)) rotateY(var(--tilt-y-far));
   transition: transform 0.4s ease-out;
-  background: radial-gradient(circle, rgba(77, 127, 255, 0.16) 0%, rgba(77, 127, 255, 0.05) 45%, transparent 72%);
+  background: radial-gradient(circle, rgba(111, 163, 132, 0.16) 0%, rgba(111, 163, 132, 0.05) 45%, transparent 72%);
   filter: blur(2px);
   pointer-events: none;
 }
@@ -152,14 +152,14 @@
    effect in AvoraSystem) — background activity independent of the signal,
    so the panel never reads as fully frozen between phases. */
 .flow__ambient {
-  fill: #9db8ff;
+  fill: #b5d6c0;
   opacity: 0;
 }
 
 .flow__rail-progress {
-  stroke: #4d7fff;
+  stroke: #6fa384;
   stroke-width: 0.55;
-  filter: drop-shadow(0 0 2.5px rgba(77, 127, 255, 0.75));
+  filter: drop-shadow(0 0 2.5px rgba(111, 163, 132, 0.75));
 }
 
 .flow__branch {
@@ -183,12 +183,12 @@
 
 .flow__branch-label.is-active {
   opacity: 1;
-  color: rgba(205, 217, 255, 0.75);
+  color: rgba(216, 234, 223, 0.75);
 }
 
 .flow__signal {
-  fill: #9db8ff;
-  filter: drop-shadow(0 0 3px rgba(126, 162, 255, 0.9)) drop-shadow(0 0 7px rgba(77, 127, 255, 0.55));
+  fill: #b5d6c0;
+  filter: drop-shadow(0 0 3px rgba(156, 197, 170, 0.9)) drop-shadow(0 0 7px rgba(111, 163, 132, 0.55));
 }
 
 .flow-station {
@@ -223,16 +223,16 @@
 }
 
 .flow-station--handled .flow-station__node {
-  color: rgba(210, 220, 255, 0.75);
-  border-color: rgba(77, 127, 255, 0.3);
-  box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 0 10px -4px rgba(77, 127, 255, 0.4);
+  color: rgba(216, 234, 223, 0.75);
+  border-color: rgba(111, 163, 132, 0.3);
+  box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 0 10px -4px rgba(111, 163, 132, 0.4);
 }
 
 .flow-station--active .flow-station__node {
-  color: #cdd9ff;
-  border-color: rgba(77, 127, 255, 0.6);
-  background: linear-gradient(155deg, rgba(77, 127, 255, 0.28), rgba(77, 127, 255, 0.04) 55%, rgba(77, 127, 255, 0.14));
-  box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(77, 127, 255, 0.2), 0 0 18px -2px rgba(77, 127, 255, 0.5), 0 0 34px -6px rgba(77, 127, 255, 0.3);
+  color: #d8eadf;
+  border-color: rgba(111, 163, 132, 0.6);
+  background: linear-gradient(155deg, rgba(111, 163, 132, 0.28), rgba(111, 163, 132, 0.04) 55%, rgba(111, 163, 132, 0.14));
+  box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(111, 163, 132, 0.2), 0 0 18px -2px rgba(111, 163, 132, 0.5), 0 0 34px -6px rgba(111, 163, 132, 0.3);
   animation: flow-node-pulse 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -258,14 +258,14 @@
 }
 
 .flow-station--active .flow-station__led {
-  background: #7ea2ff;
-  box-shadow: 0 0 0 2.5px rgba(126, 162, 255, 0.25);
+  background: #9cc5aa;
+  box-shadow: 0 0 0 2.5px rgba(156, 197, 170, 0.25);
   animation: avora-status-pulse 1.8s ease-in-out infinite;
 }
 
 .flow-station--handled .flow-station__led {
-  background: #6fe3a0;
-  box-shadow: 0 0 0 2px rgba(111, 227, 160, 0.2);
+  background: #cfe3a0;
+  box-shadow: 0 0 0 2px rgba(207, 227, 160, 0.2);
 }
 
 .flow-station__check {
@@ -276,9 +276,9 @@
   height: 15px;
   padding: 2px;
   border-radius: 50%;
-  background: #0b0d12;
-  border: 1px solid rgba(77, 127, 255, 0.35);
-  color: #6fe3a0;
+  background: #141a16;
+  border: 1px solid rgba(111, 163, 132, 0.35);
+  color: #cfe3a0;
   animation: flow-check-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
@@ -296,7 +296,7 @@
   position: absolute;
   inset: -1px;
   border-radius: inherit;
-  border: 1.5px solid rgba(126, 162, 255, 0.55);
+  border: 1.5px solid rgba(156, 197, 170, 0.55);
   animation: flow-ring-burst 0.7s ease-out;
 }
 
@@ -314,7 +314,7 @@
   bottom: 6px;
   height: 1.5px;
   border-radius: 1px;
-  background: rgba(126, 162, 255, 0.7);
+  background: rgba(156, 197, 170, 0.7);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.5s ease-out;
@@ -343,7 +343,7 @@
   position: absolute;
   inset: -3px;
   border-radius: inherit;
-  border: 1.5px solid rgba(126, 162, 255, 0.5);
+  border: 1.5px solid rgba(156, 197, 170, 0.5);
   animation: flow-ring-burst 0.9s ease-out 0.1s both;
 }
 
@@ -388,7 +388,7 @@
   z-index: 3;
   padding: 0.4rem 0.7rem;
   border-radius: 999px;
-  background: rgba(16, 19, 26, 0.92);
+  background: rgba(20, 26, 22, 0.92);
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.6);
@@ -486,7 +486,7 @@
 }
 
 .flow-station__dot--handled {
-  background: #4d7fff;
+  background: #6fa384;
 }
 
 .flow-station--compact {
@@ -529,7 +529,7 @@
 
 .flow__checklist svg {
   flex: none;
-  color: #6fe3a0;
+  color: #cfe3a0;
 }
 
 @media (max-width: 600px) {

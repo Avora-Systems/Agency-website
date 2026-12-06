@@ -37,7 +37,7 @@
 }
 
 .showcase-demo__tab:hover {
-  background: #e7e9ee;
+  background: var(--pill-bg-hover);
 }
 
 .showcase-demo__tab.is-active {
@@ -112,10 +112,10 @@
   width: 100%;
   aspect-ratio: 8 / 5;
   overflow: hidden;
-  background: #fff;
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 0 0 12px 12px;
-  box-shadow: 0 40px 80px -40px rgba(11, 11, 15, 0.35);
+  box-shadow: 0 40px 80px -40px rgba(var(--ink-rgb), 0.35);
 }
 
 .concept {
